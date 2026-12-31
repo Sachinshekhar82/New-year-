@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#200b16">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="A little New Year surprise, made with all my love.">
+  <title>For My Love • Happy New Year 2027</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.92em' font-size='85'%3E🌹%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to my letter</a>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <canvas id="celebration" aria-hidden="true"></canvas>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Back to the top"><span>♡</span> <span>Forever yours.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#letter">My letter</a>
+      <a href="#wishes">My wishes</a>
+    </nav>
+    <span class="header-year">01.01.2027</span>
+  </header>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-photo" role="img" aria-label="A beautiful bouquet of red roses"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> For the love of my life <span></span></p>
+          <h1 id="hero-title">Happy<br>New Year<span class="hero-year">2027<span class="period">.</span></span></h1>
+          <p class="hero-message">A new year, a thousand new memories,<br class="desktop-break"> and still, <em>my favorite person is you.</em></p>
+          <a class="button primary" href="#letter">Open your surprise <span aria-hidden="true">♡</span></a>
+          <p class="hero-foot">Made with love, just for you.</p>
+        </div>
+        <div class="photo-caption"><span>🌹</span> If roses could speak, they'd say I love you.</div>
+      </div>
+      <a class="scroll-cue" href="#countdown" aria-label="Scroll to the countdown">↓</a>
+    </section>
+    <section class="countdown section" id="countdown" aria-labelledby="count-heading">
+      <div class="section-center">
+        <p class="eyebrow">Our next chapter</p>
+        <h2 id="count-heading">Counting down to <em>us.</em></h2>
+        <p id="count-message">Every second brings us closer to another beautiful year.</p>
+        <div class="timer" id="timer" aria-label="Countdown to New Year in India">
+          <div><span id="days">00</span><small>Days</small></div>
+          <i>:</i>
+          <div><span id="hours">00</span><small>Hours</small></div>
+          <i>:</i>
+          <div><span id="minutes">00</span><small>Minutes</small></div>
+          <i>:</i>
+          <div><span id="seconds">00</span><small>Seconds</small></div>
+        </div>
+        <button class="button outline" id="celebrate" type="button">Make a wish <span aria-hidden="true">✦</span></button>
+        <p id="wish-status" class="wish-status" role="status"></p>
+      </div>
+    </section>
+    <section class="section letter-section" id="letter" aria-labelledby="letter-title">
+      <div class="letter-layout">
+        <div class="letter-art">
+          <div class="frame">
+            <div class="rose-photo" role="img" aria-label="Red and pink roses glowing in candlelight"></div>
+            <span class="photo-note">A rose for every reason I love you. ♡</span>
+          </div>
+        </div>
+        <div class="letter-intro">
+          <p class="eyebrow">A little love letter</p>
+          <h2 id="letter-title">To the girl<br>who feels like <em>home.</em></h2>
+          <p>Some things are too special for a simple “Happy New Year.” So I made a little corner of the internet just for you.</p>
+          <button class="button primary" type="button" id="open-letter">Open my letter <span aria-hidden="true">✉</span></button>
+          <div class="signature">With all my love,<br><strong>Sachin ♡</strong></div>
+        </div>
+      </div>
+    </section>
+    <section class="section wishes" id="wishes" aria-labelledby="wish-title">
+      <div class="section-center">
+        <p class="eyebrow">My wishes for you</p>
+        <h2 id="wish-title">May 2027 give you<br><em>everything you deserve.</em></h2>
+        <p>And may I be there to celebrate the little things and the big ones with you.</p>
+      </div>
+      <div class="wish-grid">
+        <article class="wish-card"><span class="wish-icon" aria-hidden="true">✧</span><h3>More smiles</h3><p>I hope every day brings you a little more joy, a little more peace, and reasons to laugh until your cheeks hurt.</p></article>
+        <article class="wish-card"><span class="wish-icon" aria-hidden="true">🌹</span><h3>More love</h3><p>On good days and difficult days, may you always feel safe, valued, heard and loved for exactly who you are.</p></article>
+        <article class="wish-card"><span class="wish-icon" aria-hidden="true">☾</span><h3>More dreams</h3><p>I hope you chase everything that sets your heart on fire. I'll always be cheering for you.</p></article>
+      </div>
+    </section>
+    <section class="section rose-gift" aria-labelledby="rose-title">
+      <div class="section-center">
+        <div class="rose-emblem" aria-hidden="true">🌹</div>
+        <p class="eyebrow">A bouquet, just for you</p>
+        <h2 id="rose-title">One rose is never enough.</h2>
+        <p>Tap the button for a little love, whenever you need it.</p>
+        <div class="bouquet" id="bouquet" aria-hidden="true"><span>🌹</span><span>🌹</span><span>🌹</span></div>
+        <button class="button primary" id="send-rose" type="button">Give me another rose <span aria-hidden="true">♡</span></button>
+        <p class="wish-status" id="rose-status" role="status">Three roses already waiting for you.</p>
+      </div>
+    </section>
+    <section class="finale section">
+      <div class="section-center">
+        <div class="heart-mark" aria-hidden="true">♡</div>
+        <h2>New year. Same us.<br><em>Even more love.</em></h2>
+        <p>Here's to more late-night talks, silly jokes, peaceful moments, and a thousand more reasons to be grateful for you.</p>
+        <p class="final-line">Happy New Year, my love. Always and forever.</p>
+        <button class="button outline" id="final-celebrate" type="button">Celebrate us <span aria-hidden="true">✦</span></button>
+      </div>
+    </section>
+  </main>
+  <footer><span>2027 • A little piece of my heart</span><a href="#home">Back to top ↑</a></footer>
+  <dialog id="love-letter" aria-labelledby="dialog-title">
+    <div class="letter-paper">
+      <button class="close" type="button" id="close-letter" aria-label="Close letter">×</button>
+      <span class="letter-stamp" aria-hidden="true">♡</span>
+      <p class="eyebrow">January 1, 2027</p>
+      <h2 id="dialog-title">My dearest love,</h2>
+      <p>As we step into 2027, I just want you to know how grateful I am to have you in my life. You make ordinary moments feel special, and even the simplest days feel a little brighter.</p>
+      <p>I wish I could give you every rose in the world, every star in the sky, and every reason to smile. But most of all, I want to give you my time, my patience, my support and all the love in my heart.</p>
+      <p>No matter what this year brings, I hope we keep choosing each other, growing together, and making beautiful memories. I hope your dreams come true, your heart stays happy, and you never forget how deeply you are loved.</p>
+      <p>Happy New Year, my love. Thank you for being you. I love you more than words can ever explain. May 2027 be our sweetest chapter yet. ❤️</p>
+      <p class="signature">Yours, always,<br><strong>Sachin</strong></p>
+      <button class="button primary" id="letter-celebrate" type="button">Sending you all my love <span aria-hidden="true">♡</span></button>
+    </div>
+  </dialog>
+</body>
+</html>
